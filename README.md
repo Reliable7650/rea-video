@@ -20,6 +20,10 @@ rea-video's verdict: the left is all live footage, one set and two camera positi
 
 </div>
 
+<p align="center">
+  <a href="https://x.com/Womanhood1877"><img alt="Fork contact on X · @Womanhood1877" src="https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=27272A"></a>
+</p>
+
 > Reports come out in the language you ask in (Chinese or English; your agent passes `--lang`). The detailed docs are in Chinese for now; your agent reads them and answers in your language. The six example reports below are in English, so you can see what a report looks like without installing anything.
 
 ## What it can break down
